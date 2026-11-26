@@ -69,7 +69,7 @@
         "herramientas": ["Cabal"],
         "imagenes": [],
         "github": "https://github.com/RemiH06/Sulfur",
-        "metricas": { "lineas": 1148, "dias": 3, "ultimo": "2026-10-04" },
+        "metricas": { "lineas": 1637, "dias": 4, "ultimo": "2026-10-27" },
         "estrellas": 1,
         "logo": "./img/logos/sulfur.svg",
         "docs": "https://remih06.github.io/Sulfur/"
@@ -165,7 +165,7 @@
             { "src": "./img/sw/ghw_ss2.png", "caption": "At the end a summary of all the previous info (not finished yet)" }
         ],
         "github": "https://github.com/RemiH06/GitHub-Wrapped",
-        "metricas": { "lineas": 1310, "dias": 26, "ultimo": "2025-04-19" },
+        "metricas": { "lineas": 1310, "dias": 27, "ultimo": "2026-11-02" },
         "estrellas": 1,
         "docs": "https://remih06.github.io/GitHub-Wrapped/"
     },
@@ -188,18 +188,19 @@
     {
         "nombre": "Mapo",
         "autor": "RemLam",
-        "descripcion": "Gaiarda contesta qué hay; Mapo contesta qué deberías hacer con eso. Cruza datos geográficos (del INEGI, sobre todo) para decidir dónde conviene poner un negocio, dónde buscar cierto perfil para contratar o qué zonas se quedaron sin servicios, y ahora también planea rutas de logística de carga.",
+        "descripcion": "Gaiarda contesta qué hay; Mapo contesta qué deberías hacer con eso. Cruza datos abiertos de México (censo y DENUE del INEGI, IMSS, SESNSP, transporte público) para decidir dónde conviene poner un negocio o qué zonas se quedaron lejos de un hospital, una escuela o el súper. Tiene un buscador que entiende español común (un sistema experto, sin LLM), perfiles de colonia, minutos a pie o en carro hasta cada servicio calculados con OSRM, el precio de la vivienda por AGEB con un rango conformal que dice qué tan seguro está, riesgos, y rutas de logística con varios depósitos, todo sobre mapas propios en MapLibre.",
         "status": "In progress",
         "categoria": "obras",
         "lenguajes": ["Elixir", "Python"],
-        "herramientas": ["Phoenix LiveView", "PostgreSQL", "PostGIS", "FastAPI", "Tailwind", "Docker"],
+        "herramientas": ["Phoenix LiveView", "PostgreSQL", "PostGIS", "FastAPI", "OR-Tools", "OSRM", "MapLibre", "Tailwind", "Docker"],
         "imagenes": [
             { "src": "./img/sw/mapo_ss1.png", "caption": "" },
             { "src": "./img/sw/mapo_ss2.png", "caption": "" }
         ],
-        "github": "https://github.com/RemiH06/Mapo",
-        "metricas": { "lineas": 649, "dias": 20, "ultimo": "2025-08-01" },
-        "forks": 1
+        "github": "https://github.com/RemiH06/mapoDoufu",
+        "sitio": "https://mapo.remlam.dev",
+        "metricas": { "lineas": 43103, "dias": 27, "ultimo": "2026-11-25" },
+        "estrellas": 1
     },
     {
         "nombre": "Lithomancer",
@@ -352,7 +353,7 @@
             { "src": "./img/sw/ln_ss8.png", "caption": "Moasic view for Nectariniidae family" }
         ],
         "github": "https://github.com/RemiH06/LinNeo",
-        "metricas": { "lineas": 8041, "dias": 19, "ultimo": "2026-07-22" },
+        "metricas": { "lineas": 6279, "dias": 22, "ultimo": "2026-11-15" },
         "estrellas": 1,
         "docs": "https://remih06.github.io/LinNeo/"
     },
@@ -391,8 +392,8 @@
             { "src": "./img/sw/irofactory_ss4.png", "caption": "Apolo theme" }
         ],
         "github": "https://github.com/RemiH06/iroFactory",
-        "metricas": { "lineas": 25392, "dias": 17, "ultimo": "2026-10-14" },
-        "estrellas": 1,
+        "metricas": { "lineas": 27233, "dias": 21, "ultimo": "2026-11-12" },
+        "estrellas": 2,
         "logo": "./img/logos/irofactory.svg",
         "docs": "https://remih06.github.io/iroFactory/"
     },
@@ -406,7 +407,7 @@
         "herramientas": ["FastAPI", "Pillow", "React", "Vite"],
         "imagenes": [],
         "github": "https://github.com/RemiH06/Proun",
-        "metricas": { "lineas": 9095, "dias": 13, "ultimo": "2026-09-29" },
+        "metricas": { "lineas": 10579, "dias": 14, "ultimo": "2026-11-14" },
         "estrellas": 1,
         "logo": "./img/logos/proun.svg",
         "docs": "https://remih06.github.io/Proun/"
@@ -421,7 +422,7 @@
         "herramientas": ["clap", "rayon", "serde", "D3", "esbuild"],
         "imagenes": [],
         "github": "https://github.com/RemiH06/Ariadne",
-        "metricas": { "lineas": 4901, "dias": 4, "ultimo": "2026-09-11" },
+        "metricas": { "lineas": 5489, "dias": 5, "ultimo": "2026-11-03" },
         "estrellas": 1,
         "logo": "./img/logos/ariadne.svg",
         "docs": "https://remih06.github.io/Ariadne/"
@@ -453,7 +454,8 @@
         "github": "https://github.com/RemiH06/Fontificar",
         "metricas": { "lineas": 2049, "dias": 1, "ultimo": "2026-10-20" },
         "logo": "./img/logos/fontificar.svg",
-        "docs": "https://remih06.github.io/Fontificar/"
+        "docs": "https://remih06.github.io/Fontificar/",
+        "estrellas": 1
     },
     {
         "nombre": "Knee Abnormality Detection",
@@ -507,5 +509,44 @@
         "metricas": { "lineas": 6661, "dias": 8, "ultimo": "2026-08-03" },
         "logo": "./img/logos/gaiarda.svg",
         "docs": "https://remih06.github.io/Gaiarda/"
+    },
+    {
+        "nombre": "ReadMyWidgets",
+        "autor": "RemLam",
+        "descripcion": "GitHub Action sin dependencias que genera fichas de repositorio, bloques de stack y widgets animados como SVG estático para el README de un perfil, donde GitHub no deja usar JavaScript ni CSS propio. Corre en el repo de quien la usa y publica los SVG en una rama aparte, sin servidor de por medio.",
+        "status": "In progress",
+        "categoria": "herramientas",
+        "lenguajes": ["JS"],
+        "herramientas": ["Node.js", "GitHub Actions"],
+        "imagenes": [],
+        "github": "https://github.com/RemiH06/ReadMyWidgets",
+        "metricas": { "lineas": 2573, "dias": 1, "ultimo": "2026-10-22" }
+    },
+    {
+        "nombre": "Bakery",
+        "autor": "RemLam",
+        "descripcion": "Mi homelab: una Raspberry Pi 5 y un escritorio con GPU que hostean mis proyectos y sirven modelos de lenguaje locales dentro de una red privada, sin abrir puertos. Los modelos locales (los Bakers) leen lo voluminoso y devuelven JSON corto y validado, así un agente de código gasta hasta 33 veces menos tokens al analizar videos; un vigilante cambia de modelo según la VRAM libre y cada trabajo programado avisa al teléfono si falla o deja de correr. El nombre viene de los pays (Pi's) que se hornean ahí.",
+        "status": "In progress",
+        "categoria": "herramientas",
+        "lenguajes": ["Python", "PowerShell", "Bash"],
+        "herramientas": ["llama.cpp", "Docker", "Tailscale", "Cloudflare", "Pydantic", "SQLite", "MCP", "uv"],
+        "imagenes": [],
+        "github": "https://github.com/RemiH06/Bakery",
+        "metricas": { "lineas": 5548, "dias": 18, "ultimo": "2026-11-22" },
+        "estrellas": 2
+    },
+    {
+        "nombre": "Doll",
+        "autor": "RemLam",
+        "descripcion": "RAG local sobre notas en Markdown: busca en una bóveda de Obsidian sin leerla completa, responde con un modelo local y comprueba por código que cada cita exista textual en lo recuperado; si ninguna sobrevive, contesta que no lo encontró. Se usa desde la terminal y como servidor MCP para agentes de código. El nombre viene de RAG doll, muñeca de trapo.",
+        "status": "In progress",
+        "categoria": "herramientas",
+        "lenguajes": ["Python", "Rust"],
+        "herramientas": ["SQLite", "MCP", "llama.cpp", "uv"],
+        "imagenes": [],
+        "github": "https://github.com/RemiH06/Doll",
+        "metricas": { "lineas": 2731, "dias": 5, "ultimo": "2026-11-13" },
+        "estrellas": 1,
+        "docs": "https://remih06.github.io/Doll/"
     }
 ]

@@ -1,6 +1,6 @@
 // Mide cada proyecto de docs/json/sw.json desde su historia de git y escribe
 // `metricas` (líneas únicas, días con commits, último cambio) más estrellas,
-// forks y página de documentación de GitHub. Uso: node tools/metrics.js [--dry]
+// forks y página de documentación de GitHub. Uso: node tools/metrics.js [--dry] [--solo <nombre>]
 //
 // De dónde sale cada repo: un clon de GitHub en el temporal del sistema, que se
 // reutiliza entre corridas. Si el clon falla (repo enorme o borrado de GitHub),
@@ -11,6 +11,8 @@ const os = require("os");
 const path = require("path");
 
 const dry = process.argv.includes("--dry");
+const soloAt = process.argv.indexOf("--solo");
+const solo = soloAt > -1 ? process.argv[soloAt + 1] : null; // mide un solo proyecto; los demás quedan igual
 const swPath = path.join(__dirname, "..", "docs", "json", "sw.json");
 const factory = path.join(__dirname, "..", "..");
 const cache = path.join(os.tmpdir(), "lambdasvault-repos");
@@ -137,6 +139,7 @@ async function githubCounts() {
   fs.mkdirSync(cache, { recursive: true });
 
   for (const p of sw) {
+    if (solo && p.nombre !== solo) continue;
     const dir = p.github && repoDir(p.github, local);
     const m = dir && measure(dir);
     if (m) p.metricas = m;

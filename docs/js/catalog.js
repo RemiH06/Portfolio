@@ -14,6 +14,9 @@ const STAR_SVG =
 const FORK_SVG =
   '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z"></path></svg>';
 
+const GLOBE_SVG =
+  '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM5.78 8.75a9.64 9.64 0 0 0 1.363 4.177c.255.426.542.832.857 1.215.245-.296.551-.705.857-1.215A9.64 9.64 0 0 0 10.22 8.75Zm4.44-1.5a9.64 9.64 0 0 0-1.363-4.177c-.307-.51-.612-.919-.857-1.215a9.927 9.927 0 0 0-.857 1.215A9.64 9.64 0 0 0 5.78 7.25Zm-5.944 1.5H1.543a6.507 6.507 0 0 0 4.666 5.5c-.123-.181-.24-.365-.352-.552-.715-1.192-1.437-2.874-1.581-4.948Zm-2.733-1.5h2.733c.144-2.074.866-3.756 1.58-4.948.12-.197.237-.381.353-.552a6.507 6.507 0 0 0-4.666 5.5Zm10.181 1.5c-.144 2.074-.866 3.756-1.58 4.948-.12.197-.237.381-.353.552a6.507 6.507 0 0 0 4.666-5.5Zm2.733-1.5a6.507 6.507 0 0 0-4.666-5.5c.123.181.24.365.353.552.714 1.192 1.436 2.874 1.58 4.948Z"></path></svg>';
+
 // SVG `original` de devicon: la fuente de devicon pinta un solo color por glifo,
 // el SVG trae los colores reales de cada logo. Verificar con tools/check_icons.js
 const DEVICON = "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons";
@@ -31,7 +34,7 @@ const iconMap = {
   Airflow: "apacheairflow", Kafka: "apachekafka", Docker: "docker", NetworkX: "networkx",
   pandas: "pandas", Plotly: "plotly", Octokit: "github", "scikit-learn": "scikitlearn",
   PyTorch: "pytorch", TensorFlow: "tensorflow", OpenCV: "opencv", Kaggle: "kaggle",
-  pytest: "pytest",
+  pytest: "pytest", PowerShell: "powershell", Bash: "bash", Cloudflare: "cloudflare",
 };
 const iconUrl = (name) => `${DEVICON}/${name}/${name}-original.svg`;
 
@@ -54,7 +57,9 @@ const localIcons = {
   CustomTkinter: "customtkinter.png", Pillow: "pillow.png", XGBoost: "xgboost.png",
   PostGIS: "postgis.png", tidymodels: "tidymodels.png", fable: "fable.png", pydicom: "pydicom.png",
   clap: "clap.png", requests: "requests.png", Gymnasium: "gymnasium.png", librosa: "librosa.png",
-  "scikit-optimize": "skopt.png",
+  "scikit-optimize": "skopt.png", "llama.cpp": "llamacpp.svg", Tailscale: "tailscale.svg",
+  MCP: "modelcontextprotocol.svg", Pydantic: "pydantic.svg", uv: "uv.svg",
+  MapLibre: "maplibre.svg",
 };
 
 // librerías sin logo propio: se suman al tooltip del ícono de su lenguaje
@@ -62,7 +67,7 @@ const parentOf = {
   Room: "Kotlin", Volley: "Kotlin", Retrofit: "Kotlin", Glance: "Kotlin", MPAndroidChart: "Kotlin",
   serde: "Rust", rayon: "Rust",
   selectolax: "Python", BeautifulSoup: "Python", fontTools: "Python", Shapely: "Python",
-  "Praat (parselmouth)": "Python",
+  "Praat (parselmouth)": "Python", "OR-Tools": "Python",
 };
 
 const STATUS_LABEL = {
@@ -280,8 +285,11 @@ function lastChange(p) {
   return `<time class="last" datetime="${d}" title="Último cambio en el código">${MONTHS[+mo - 1]} ${y}</time>`;
 }
 
-// documentación (si tiene página) y repo con estrellas y forks; en cero no aparecen
+// sitio en vivo, documentación (si tiene página) y repo con estrellas y forks; en cero no aparecen
 function linksHtml(p, hasRepo) {
+  const site = p.sitio
+    ? `<a class="link" href="${escapeHtml(p.sitio)}" target="_blank" rel="noopener" aria-label="Sitio en vivo" title="Sitio en vivo">${GLOBE_SVG}</a>`
+    : "";
   const docs = p.docs
     ? `<a class="link" href="${escapeHtml(p.docs)}" target="_blank" rel="noopener" aria-label="Documentación" title="Documentación">${BOOK_SVG}</a>`
     : "";
@@ -292,7 +300,7 @@ function linksHtml(p, hasRepo) {
   const repo = hasRepo
     ? `<a class="link" href="${escapeHtml(p.github)}" target="_blank" rel="noopener" aria-label="Repositorio en GitHub" title="Repositorio en GitHub">${counts}${GITHUB_SVG}</a>`
     : "";
-  return docs || repo ? `<div class="links">${docs}${repo}</div>` : "";
+  return site || docs || repo ? `<div class="links">${site}${docs}${repo}</div>` : "";
 }
 
 function renderCard(list, idx) {
