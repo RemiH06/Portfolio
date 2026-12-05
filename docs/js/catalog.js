@@ -59,7 +59,7 @@ const localIcons = {
   clap: "clap.png", requests: "requests.png", Gymnasium: "gymnasium.png", librosa: "librosa.png",
   "scikit-optimize": "skopt.png", "llama.cpp": "llamacpp.svg", Tailscale: "tailscale.svg",
   MCP: "modelcontextprotocol.svg", Pydantic: "pydantic.svg", uv: "uv.svg",
-  MapLibre: "maplibre.svg",
+  MapLibre: "maplibre.svg", DuckDB: "duckdb.svg", Caddy: "caddy.svg",
 };
 
 // librerías sin logo propio: se suman al tooltip del ícono de su lenguaje

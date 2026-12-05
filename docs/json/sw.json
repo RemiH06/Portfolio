@@ -22,7 +22,7 @@
         "status": "Stand by",
         "categoria": "apps",
         "lenguajes": ["Kotlin", "PHP", "MySQL"],
-        "herramientas": ["Jetpack Compose", "Room", "Volley", "MPAndroidChart"],
+        "herramientas": ["Room", "Volley", "MPAndroidChart"],
         "imagenes": [
             { "src": "./img/sw/savetrack_ss1.png", "caption": "Login" },
             { "src": "./img/sw/savetrack_ss2.png", "caption": "Expenses list example" },
@@ -341,11 +341,11 @@
     {
         "nombre": "LinNeo",
         "autor": "RemLam",
-        "descripcion": "Grafo de conocimiento de biodiversidad con unos 2.5 millones de especies del backbone taxonómico de GBIF, cada una con su jerarquía completa (de Biota hasta especie) y su distribución geográfica. Corre sobre Neo4j con una API en FastAPI y un frontend en React con D3 y Leaflet.",
-        "status": "Stand by",
+        "descripcion": "Grafo de conocimiento de biodiversidad con unos 2.5 millones de especies del backbone taxonómico de GBIF, cada una con su jerarquía completa (de Biota hasta especie) y su distribución geográfica. Corre sobre Neo4j, con los datos preparados en DuckDB, una API en FastAPI y un frontend en React con D3 y mapas propios en SVG.",
+        "status": "In progress",
         "categoria": "obras",
         "lenguajes": ["Python", "JS"],
-        "herramientas": ["Neo4j", "FastAPI", "React", "Vite", "D3", "Leaflet"],
+        "herramientas": ["Neo4j", "DuckDB", "FastAPI", "React", "Vite", "D3", "Caddy", "Docker"],
         "imagenes": [
             { "src": "./img/sw/ln_ss1.png", "caption": "Living graph, navigable to find any species" },
             { "src": "./img/sw/ln_ss5.png", "caption": "Taxonomy and distribution for Lactarius Indigo" },
@@ -353,6 +353,7 @@
             { "src": "./img/sw/ln_ss8.png", "caption": "Moasic view for Nectariniidae family" }
         ],
         "github": "https://github.com/RemiH06/LinNeo",
+        "sitio": "https://linneo.remlam.dev",
         "metricas": { "lineas": 6279, "dias": 22, "ultimo": "2026-11-15" },
         "estrellas": 1,
         "docs": "https://remih06.github.io/LinNeo/"
@@ -360,7 +361,7 @@
     {
         "nombre": "tanGo",
         "autor": "RemLam",
-        "descripcion": "Coordina semáforos combinando un algoritmo inspirado en SCOOT con aprendizaje por refuerzo (PPO), para que se pierda menos tiempo en los cruces del centro de Guadalajara. Opera sobre 354 intersecciones reales de OpenStreetMap, cada hora un DAG de Airflow le mete clima y tráfico reales, y el agente entrenado detiene 15 veces menos vehículos que el baseline.",
+        "descripcion": "Coordina semáforos combinando un algoritmo inspirado en SCOOT con aprendizaje por refuerzo (PPO), para que se pierda menos tiempo en los cruces del centro de Guadalajara. Opera sobre 354 intersecciones reales de OpenStreetMap y cada hora un DAG de Airflow le mete clima y tráfico reales. La primera versión no dio resultados válidos (la heurística pisaba al agente), así que la estoy rehaciendo.",
         "status": "Stand by",
         "categoria": "obras",
         "lenguajes": ["Python"],
@@ -401,12 +402,13 @@
         "nombre": "Proun",
         "autor": "RemLam",
         "descripcion": "Generador de fotomontajes constructivistas, nombrado por los Proun de El Lissitzky: toma fotos de tus carpetas, las aplana a una sola tinta y las obliga a compartir una superficie con capas, repeticiones y caleidoscopios. Lo uso seguido.",
-        "status": "Concluded",
+        "status": "In progress",
         "categoria": "diseno",
         "lenguajes": ["Python", "TypeScript"],
         "herramientas": ["FastAPI", "Pillow", "React", "Vite"],
         "imagenes": [],
         "github": "https://github.com/RemiH06/Proun",
+        "sitio": "https://proun.remlam.dev/docs/",
         "metricas": { "lineas": 10579, "dias": 14, "ultimo": "2026-11-14" },
         "estrellas": 1,
         "logo": "./img/logos/proun.svg",

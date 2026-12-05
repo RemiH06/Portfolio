@@ -23,3 +23,4 @@ Las marcas son de sus dueños; aquí solo indican con qué está hecho cada proy
 | neo4j.svg | Simple Icons 16.35.0 | CC0 1.0 | Color de la marca (#4581C3) horneado; reemplaza al SVG de devicon, que trae el logo diminuto |
 | maplibre.svg | Simple Icons 16.35.0 | CC0 1.0 | Color de la marca (#396CB2) horneado |
 | globe (en línea en `js/catalog.js`) | [Octicons](https://primer.style/octicons) de GitHub | MIT | Color del texto; enlace al sitio en vivo |
+| duckdb.svg, caddy.svg | Simple Icons 16.35.0 | CC0 1.0 | Color de la marca horneado (#FFF000 y #1F88C0) |
