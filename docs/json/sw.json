@@ -193,10 +193,7 @@
         "categoria": "obras",
         "lenguajes": ["Elixir", "Python"],
         "herramientas": ["Phoenix LiveView", "PostgreSQL", "PostGIS", "FastAPI", "OR-Tools", "OSRM", "MapLibre", "Tailwind", "Docker"],
-        "imagenes": [
-            { "src": "./img/sw/mapo_ss1.png", "caption": "" },
-            { "src": "./img/sw/mapo_ss2.png", "caption": "" }
-        ],
+        "imagenes": [],
         "github": "https://github.com/RemiH06/mapoDoufu",
         "sitio": "https://mapo.remlam.dev",
         "metricas": { "lineas": 43103, "dias": 27, "ultimo": "2026-11-25" },
@@ -268,7 +265,6 @@
         "herramientas": ["Jetpack Compose", "Glance", "Retrofit", "Glyph SDK", "Android Studio"],
         "imagenes": [
             { "src": "./img/sw/mg_ss1.png", "caption": "Fluid simulation main page" },
-            { "src": "./img/sw/mg_ss2.png", "caption": "Config vid" },
             { "src": "./img/sw/mg_ss3.png", "caption": "Info widget" },
             { "src": "./img/sw/mg_ss4.png", "caption": "Single icon widget" }
         ],
@@ -347,10 +343,10 @@
         "lenguajes": ["Python", "JS"],
         "herramientas": ["Neo4j", "DuckDB", "FastAPI", "React", "Vite", "D3", "Caddy", "Docker"],
         "imagenes": [
-            { "src": "./img/sw/ln_ss1.png", "caption": "Living graph, navigable to find any species" },
-            { "src": "./img/sw/ln_ss5.png", "caption": "Taxonomy and distribution for Lactarius Indigo" },
-            { "src": "./img/sw/ln_ss7.png", "caption": "Taxonomy and distribution for Olea Europaea L." },
-            { "src": "./img/sw/ln_ss8.png", "caption": "Moasic view for Nectariniidae family" }
+            { "src": "./img/sw/ln2_01-inicio.webp", "caption": "The tree of life from Biota, filtered by kingdom (day mode)" },
+            { "src": "./img/sw/ln2_02-grafo-3d.webp", "caption": "The same tree in 3D, night mode" },
+            { "src": "./img/sw/ln2_04-ficha-jaguar.webp", "caption": "Species sheet for the jaguar" },
+            { "src": "./img/sw/ln2_07-mapa.webp", "caption": "Distribution map, drawn in-house with Equal Earth" }
         ],
         "github": "https://github.com/RemiH06/LinNeo",
         "sitio": "https://linneo.remlam.dev",
@@ -437,7 +433,14 @@
         "categoria": "apps",
         "lenguajes": ["Kotlin"],
         "herramientas": ["Jetpack Compose", "Glyph SDK", "Android Studio"],
-        "imagenes": [],
+        "imagenes": [
+            { "src": "./img/sw/rgt_ss1.png", "caption": "App home with the button that adds the toys and the fluid preview" },
+            { "src": "./img/sw/rgt_ss2.png", "caption": "Fluid preview in the app, splashing after a tap" },
+            { "src": "./img/sw/rgt_ss3.png", "caption": "Gallery preview showing a hand-drawn glyph" },
+            { "src": "./img/sw/rgt_ss4.png", "caption": "Glyph editor on the real LED layout with five brightness levels" },
+            { "src": "./img/sw/rgt_ss5.png", "caption": "Pulse preview: three nested shapes following a song" },
+            { "src": "./img/sw/rgt_ss6.png", "caption": "Picking a rest pose and shapes for pulse" }
+        ],
         "github": "https://github.com/RemiH06/RemsGlyphToys",
         "metricas": { "lineas": 4055, "dias": 9, "ultimo": "2026-10-21" },
         "estrellas": 1,
